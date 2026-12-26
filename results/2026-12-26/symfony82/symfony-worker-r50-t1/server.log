@@ -1,0 +1,13 @@
+worker-1  | 2026-12-26T01:59:02.142718347Z {"level":"info","ts":1798250342.1426501,"msg":"maxprocs: Honoring GOMAXPROCS=\"1\" as set in environment"}
+worker-1  | 2026-12-26T01:59:02.142740847Z {"level":"info","ts":1798250342.14266,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":483183820,"previous":9223372036854775807}
+worker-1  | 2026-12-26T01:59:02.142742430Z {"level":"info","ts":1798250342.1426616,"msg":"using config from file","file":"/bench-config/Caddyfile"}
+worker-1  | 2026-12-26T01:59:02.142743347Z {"level":"info","ts":1798250342.1426623,"msg":"adapted config to JSON","adapter":"caddyfile"}
+worker-1  | 2026-12-26T01:59:02.142744138Z {"level":"warn","ts":1798250342.1426632,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/bench-config/Caddyfile","line":2}
+worker-1  | 2026-12-26T01:59:02.142745388Z {"level":"warn","ts":1798250342.142665,"logger":"admin","msg":"admin endpoint disabled"}
+worker-1  | 2026-12-26T01:59:02.144318680Z {"level":"info","ts":1798250342.1442797,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1"]}
+worker-1  | 2026-12-26T01:59:02.145359680Z {"level":"info","ts":1798250342.1453178,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/tmp/bench-data/caddy"}
+worker-1  | 2026-12-26T01:59:02.145890138Z {"level":"info","ts":1798250342.1458652,"logger":"tls","msg":"finished cleaning storage units"}
+worker-1  | 2026-12-26T01:59:02.146031847Z {"level":"info","ts":1798250342.1459804,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x7cdca7676200"}
+worker-1  | 2026-12-26T01:59:02.159545055Z {"level":"info","ts":1798250342.1594656,"logger":"frankenphp","msg":"FrankenPHP started 🐘","php_version":"8.4.19","num_threads":4,"max_threads":4}
+worker-1  | 2026-12-26T01:59:02.159637930Z {"level":"info","ts":1798250342.159598,"msg":"autosaved config (load with --resume flag)","file":"/tmp/bench-config/caddy/autosave.json"}
+worker-1  | 2026-12-26T01:59:02.159642097Z {"level":"info","ts":1798250342.1596045,"msg":"serving initial configuration"}

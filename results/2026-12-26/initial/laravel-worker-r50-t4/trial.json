@@ -1,0 +1,16 @@
+{
+  "app": "laravel",
+  "engine": "worker",
+  "repetition": 4,
+  "rate": 50,
+  "marker": "eee577f17a81d6b222cc536cd257cf28",
+  "started": "2026-12-26T01:56:31.744743+00:00",
+  "images": {
+    "worker": "sha256:ed56dc5618fcb6688e754231dd36867f31617b003922274726388de0ef3e2774"
+  },
+  "warmupExit": 0,
+  "measurementStarted": "2026-12-26T01:56:35.893296+00:00",
+  "measurementExit": 0,
+  "measurementEnded": "2026-12-26T01:56:44.135916+00:00",
+  "ended": "2026-12-26T01:56:44.751336+00:00"
+}

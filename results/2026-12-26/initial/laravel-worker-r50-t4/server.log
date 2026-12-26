@@ -1,0 +1,17 @@
+worker-1  | 2026-12-26T01:56:31.974290513Z {"level":"info","ts":1798250191.974216,"msg":"maxprocs: Honoring GOMAXPROCS=\"1\" as set in environment"}
+worker-1  | 2026-12-26T01:56:31.974312347Z {"level":"info","ts":1798250191.9742255,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":483183820,"previous":9223372036854775807}
+worker-1  | 2026-12-26T01:56:31.974314097Z {"level":"info","ts":1798250191.9742272,"msg":"using config from file","file":"/bench-config/Caddyfile"}
+worker-1  | 2026-12-26T01:56:31.974314972Z {"level":"info","ts":1798250191.974228,"msg":"adapted config to JSON","adapter":"caddyfile"}
+worker-1  | 2026-12-26T01:56:31.974315805Z {"level":"warn","ts":1798250191.9742286,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/bench-config/Caddyfile","line":2}
+worker-1  | 2026-12-26T01:56:31.974316763Z {"level":"warn","ts":1798250191.9742305,"logger":"admin","msg":"admin endpoint disabled"}
+worker-1  | 2026-12-26T01:56:31.975703722Z {"level":"info","ts":1798250191.9756653,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1"]}
+worker-1  | 2026-12-26T01:56:31.977030597Z {"level":"info","ts":1798250191.976994,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/tmp/bench-data/caddy"}
+worker-1  | 2026-12-26T01:56:31.977268972Z {"level":"info","ts":1798250191.9772415,"logger":"tls","msg":"finished cleaning storage units"}
+worker-1  | 2026-12-26T01:56:31.977375263Z {"level":"info","ts":1798250191.9773407,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x6b69dd264000"}
+worker-1  | 2026-12-26T01:56:32.107225722Z {"level":"info","ts":1798250192.107114,"logger":"http.handlers.php","msg":"[bench/laravel] Octane worker booted (250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:56:32.107261680Z {"level":"info","ts":1798250192.10721,"logger":"http.handlers.php","msg":"[bench/laravel] Octane worker booted (250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:56:32.108631847Z {"level":"info","ts":1798250192.108572,"logger":"frankenphp","msg":"FrankenPHP started 🐘","php_version":"8.4.19","num_threads":4,"max_threads":4}
+worker-1  | 2026-12-26T01:56:32.108767347Z {"level":"info","ts":1798250192.1087239,"msg":"autosaved config (load with --resume flag)","file":"/tmp/bench-config/caddy/autosave.json"}
+worker-1  | 2026-12-26T01:56:32.108770722Z {"level":"info","ts":1798250192.1087325,"msg":"serving initial configuration"}
+worker-1  | 2026-12-26T01:56:37.978874377Z {"level":"info","ts":1798250197.9786298,"logger":"http.handlers.php","msg":"[bench/laravel] Octane worker booted (250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:56:42.983733421Z {"level":"info","ts":1798250202.9834003,"logger":"http.handlers.php","msg":"[bench/laravel] Octane worker booted (250 requests per boot)","syslog_level":"notice"}

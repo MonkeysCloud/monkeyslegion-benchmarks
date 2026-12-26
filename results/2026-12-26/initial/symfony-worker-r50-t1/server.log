@@ -1,0 +1,17 @@
+worker-1  | 2026-12-26T01:53:15.723845172Z {"level":"info","ts":1798249995.7237644,"msg":"maxprocs: Honoring GOMAXPROCS=\"1\" as set in environment"}
+worker-1  | 2026-12-26T01:53:15.723866547Z {"level":"info","ts":1798249995.7237763,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":483183820,"previous":9223372036854775807}
+worker-1  | 2026-12-26T01:53:15.723868089Z {"level":"info","ts":1798249995.7237782,"msg":"using config from file","file":"/bench-config/Caddyfile"}
+worker-1  | 2026-12-26T01:53:15.723868964Z {"level":"info","ts":1798249995.7237787,"msg":"adapted config to JSON","adapter":"caddyfile"}
+worker-1  | 2026-12-26T01:53:15.723869839Z {"level":"warn","ts":1798249995.7237797,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/bench-config/Caddyfile","line":2}
+worker-1  | 2026-12-26T01:53:15.723871172Z {"level":"warn","ts":1798249995.723781,"logger":"admin","msg":"admin endpoint disabled"}
+worker-1  | 2026-12-26T01:53:15.724009297Z {"level":"info","ts":1798249995.7239766,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x4943bb342200"}
+worker-1  | 2026-12-26T01:53:15.813421839Z {"level":"info","ts":1798249995.8132777,"logger":"http.handlers.php","msg":"[bench/symfony] Symfony worker booted (250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:53:15.821090964Z {"level":"info","ts":1798249995.820987,"logger":"http.handlers.php","msg":"[bench/symfony] Symfony worker booted (250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:53:15.821113172Z {"level":"info","ts":1798249995.8210742,"logger":"frankenphp","msg":"FrankenPHP started 🐘","php_version":"8.4.19","num_threads":4,"max_threads":4}
+worker-1  | 2026-12-26T01:53:15.822608297Z {"level":"info","ts":1798249995.822531,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1"]}
+worker-1  | 2026-12-26T01:53:15.823106964Z {"level":"info","ts":1798249995.8230631,"msg":"autosaved config (load with --resume flag)","file":"/tmp/bench-config/caddy/autosave.json"}
+worker-1  | 2026-12-26T01:53:15.823113672Z {"level":"info","ts":1798249995.823074,"msg":"serving initial configuration"}
+worker-1  | 2026-12-26T01:53:15.823523006Z {"level":"info","ts":1798249995.8234885,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/tmp/bench-data/caddy"}
+worker-1  | 2026-12-26T01:53:15.823747589Z {"level":"info","ts":1798249995.823724,"logger":"tls","msg":"finished cleaning storage units"}
+worker-1  | 2026-12-26T01:53:21.850766592Z {"level":"info","ts":1798250001.8505766,"logger":"http.handlers.php","msg":"[bench/symfony] Symfony worker booted (250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:53:26.848321136Z {"level":"info","ts":1798250006.8480282,"logger":"http.handlers.php","msg":"[bench/symfony] Symfony worker booted (250 requests per boot)","syslog_level":"notice"}

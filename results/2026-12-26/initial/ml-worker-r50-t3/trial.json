@@ -1,0 +1,16 @@
+{
+  "app": "ml",
+  "engine": "worker",
+  "repetition": 3,
+  "rate": 50,
+  "marker": "ad62b09bb2006e20d1e28c3928ac33e4",
+  "started": "2026-12-26T01:55:00.537507+00:00",
+  "images": {
+    "worker": "sha256:819dc70b6bf37571b2ee5c025c622ec96ac329eac98eb33c1e487d0eb3944f03"
+  },
+  "warmupExit": 0,
+  "measurementStarted": "2026-12-26T01:55:04.628745+00:00",
+  "measurementExit": 0,
+  "measurementEnded": "2026-12-26T01:55:12.883015+00:00",
+  "ended": "2026-12-26T01:55:13.439964+00:00"
+}

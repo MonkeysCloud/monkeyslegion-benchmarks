@@ -1,0 +1,13 @@
+worker-1  | 2026-12-26T02:00:07.085145085Z {"level":"info","ts":1798250407.0850582,"msg":"maxprocs: Honoring GOMAXPROCS=\"1\" as set in environment"}
+worker-1  | 2026-12-26T02:00:07.085168376Z {"level":"info","ts":1798250407.0850687,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":483183820,"previous":9223372036854775807}
+worker-1  | 2026-12-26T02:00:07.085169918Z {"level":"info","ts":1798250407.0850706,"msg":"using config from file","file":"/bench-config/Caddyfile"}
+worker-1  | 2026-12-26T02:00:07.085170710Z {"level":"info","ts":1798250407.0850713,"msg":"adapted config to JSON","adapter":"caddyfile"}
+worker-1  | 2026-12-26T02:00:07.085171376Z {"level":"warn","ts":1798250407.085072,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/bench-config/Caddyfile","line":2}
+worker-1  | 2026-12-26T02:00:07.085173001Z {"level":"warn","ts":1798250407.0850787,"logger":"admin","msg":"admin endpoint disabled"}
+worker-1  | 2026-12-26T02:00:07.085368793Z {"level":"info","ts":1798250407.0853233,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x17592e59a200"}
+worker-1  | 2026-12-26T02:00:07.099277126Z {"level":"info","ts":1798250407.0991838,"logger":"frankenphp","msg":"FrankenPHP started 🐘","php_version":"8.4.19","num_threads":4,"max_threads":4}
+worker-1  | 2026-12-26T02:00:07.100715168Z {"level":"info","ts":1798250407.1006625,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1"]}
+worker-1  | 2026-12-26T02:00:07.101348126Z {"level":"info","ts":1798250407.1012967,"msg":"autosaved config (load with --resume flag)","file":"/tmp/bench-config/caddy/autosave.json"}
+worker-1  | 2026-12-26T02:00:07.101355293Z {"level":"info","ts":1798250407.1013052,"msg":"serving initial configuration"}
+worker-1  | 2026-12-26T02:00:07.102045418Z {"level":"info","ts":1798250407.101995,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/tmp/bench-data/caddy"}
+worker-1  | 2026-12-26T02:00:07.102382251Z {"level":"info","ts":1798250407.1023393,"logger":"tls","msg":"finished cleaning storage units"}

@@ -1,0 +1,2 @@
+# Preserve console output byte for byte, including k6's padding and final blank lines.
+results/**/*.log -text whitespace=-trailing-space

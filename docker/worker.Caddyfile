@@ -1,0 +1,20 @@
+{
+    admin off
+    servers {
+        protocols h1
+    }
+    frankenphp {
+        num_threads 4
+        max_threads 4
+    }
+}
+http://:8080 {
+    root * /app/public
+    php_server {
+        worker {
+            file /app/bin/worker.php
+            num 1
+            match /*
+        }
+    }
+}

@@ -1,0 +1,18 @@
+{
+    admin off
+    servers {
+        protocols h1
+    }
+}
+http://:8080 {
+    root * /app/public
+    route {
+        rewrite * /index.php
+        reverse_proxy php:9000 {
+            transport fastcgi {
+                root /app/public
+                split .php
+            }
+        }
+    }
+}

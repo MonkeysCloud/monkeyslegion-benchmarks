@@ -23,11 +23,16 @@ COPY bench/shared.php bench/page.php bench/seed.php /bench/
 RUN php /bench/seed.php && chmod 0444 /bench/fixture.sqlite && rm /bench/seed.php
 FROM ${APP} AS app-source
 FROM composer AS installed
+ARG APP
 ENV COMPOSER_ALLOW_SUPERUSER=1 COMPOSER_HOME=/tmp/bench-composer
 WORKDIR /app
 COPY --from=app-source /app/ /app/
-RUN --mount=type=cache,target=/tmp/bench-composer/cache composer install --no-interaction --no-dev --prefer-dist --no-plugins --no-scripts --optimize-autoloader \
-    && mkdir -p var/cache var/logs storage/framework/views
+RUN --mount=type=cache,target=/tmp/bench-composer/cache \
+    if [ "$APP" = symfony ]; then \
+        composer install --no-interaction --no-dev --prefer-dist --no-scripts --optimize-autoloader; \
+    else \
+        composer install --no-interaction --no-dev --prefer-dist --no-plugins --no-scripts --optimize-autoloader; \
+    fi && mkdir -p var/cache var/logs storage/framework/views
 FROM ${FPM} AS fpm
 COPY docker/fpm.conf /usr/local/etc/php-fpm.d/zzz-bench.conf
 CMD ["php-fpm", "-F"]

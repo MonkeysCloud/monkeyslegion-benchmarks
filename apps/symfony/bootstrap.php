@@ -4,9 +4,7 @@ declare(strict_types=1);
 
 use App\Kernel;
 
-require __DIR__.'/vendor/autoload.php';
+$_SERVER['APP_RUNTIME_OPTIONS'] = ['disable_dotenv' => true];
+require __DIR__.'/vendor/autoload_runtime.php';
 
-return new Kernel(
-    getenv('APP_ENV') ?: 'production',
-    filter_var(getenv('APP_DEBUG'), FILTER_VALIDATE_BOOLEAN),
-);
+return static fn (array $context): Kernel => new Kernel($context['APP_ENV'], (bool) $context['APP_DEBUG']);

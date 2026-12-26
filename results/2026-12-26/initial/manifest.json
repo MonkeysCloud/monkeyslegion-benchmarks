@@ -1,0 +1,139 @@
+{
+  "started": "2026-12-26T01:52:07.967566+00:00",
+  "host": "macOS-27.3-arm64-arm-64bit",
+  "logicalCPUs": 14,
+  "python": "3.9.6",
+  "docker": {
+    "Client": {
+      "Version": "29.5.3",
+      "ApiVersion": "1.54",
+      "DefaultAPIVersion": "1.54",
+      "GitCommit": "d1c06ef",
+      "GoVersion": "go1.26.4",
+      "Os": "darwin",
+      "Arch": "arm64",
+      "BuildTime": "Wed Jun  3 17:59:08 2026",
+      "Context": "desktop-linux"
+    },
+    "Server": {
+      "Platform": {
+        "Name": "Docker Desktop 4.77.0 (228796)"
+      },
+      "Version": "29.5.3",
+      "ApiVersion": "1.54",
+      "MinAPIVersion": "1.40",
+      "Os": "linux",
+      "Arch": "arm64",
+      "Components": [
+        {
+          "Name": "Engine",
+          "Version": "29.5.3",
+          "Details": {
+            "ApiVersion": "1.54",
+            "Arch": "arm64",
+            "BuildTime": "Wed Jun  3 18:00:14 2026",
+            "Experimental": "true",
+            "GitCommit": "285b471",
+            "GoVersion": "go1.26.4",
+            "KernelVersion": "6.12.76-linuxkit",
+            "MinAPIVersion": "1.40",
+            "Module": "github.com/moby/moby/v2",
+            "ModuleVersion": "v2.0.0+unknown",
+            "Os": "linux"
+          }
+        },
+        {
+          "Name": "containerd",
+          "Version": "v2.2.4",
+          "Details": {
+            "GitCommit": "193637f7ee8ae5f5aa5248f49e7baa3e6164966e"
+          }
+        },
+        {
+          "Name": "runc",
+          "Version": "1.3.5",
+          "Details": {
+            "GitCommit": "v1.3.5-0-g488fc13e"
+          }
+        },
+        {
+          "Name": "docker-init",
+          "Version": "0.19.0",
+          "Details": {
+            "GitCommit": "de40ad0"
+          }
+        }
+      ],
+      "GitCommit": "285b471",
+      "GoVersion": "go1.26.4",
+      "KernelVersion": "6.12.76-linuxkit",
+      "Experimental": true,
+      "BuildTime": "2026-06-03T18:00:14.000000000+00:00"
+    }
+  },
+  "dockerResources": "aarch64 6 18832961536",
+  "compose": "Docker Compose version v5.1.4",
+  "k6Image": "grafana/k6:2.1.0@sha256:65c920dc067d5e2e00befbf982af6ad6ad0117034e8b1c65817c7975c52d4669",
+  "settings": {
+    "apps": [
+      "ml",
+      "laravel",
+      "symfony"
+    ],
+    "profile": "shared",
+    "rates": [
+      50
+    ],
+    "trials": 5,
+    "warmup": 3,
+    "seconds": 8,
+    "sample_interval": 2,
+    "skip_build": true
+  },
+  "sha256": {
+    ".dockerignore": "cc946994055cdff439b3812c3ea498304ddbe57c7ca7cbdec1ce36bef52a22b3",
+    ".gitignore": "4da056272522b41e18d117b5cf0b6168fc750913e1075d11480735c9058aa3c7",
+    "LICENSE": "eb5ce9e80ba871594d14fd45a7239d60d4035bd311e4d21855ad2d454f6d26ca",
+    "apps/laravel/.gitignore": "7e22af99ec55c5dfeb69243df1471c0a60fff471841578850ef6db5a13123f12",
+    "apps/laravel/README.md": "9d74f3a510342c9fbf225e22a16f9a3725b2d9aec5f13c85268e1cdd4f96b7ef",
+    "apps/laravel/bin/worker.php": "525511189664f7ecb746e93613b81cda96b6df2e607b37e16b1a90bf0fff60c6",
+    "apps/laravel/bootstrap/app.php": "85548b510c51ab485d7ad0021ebd13a8f15febdf7ae4eb6c4c99abada275e43e",
+    "apps/laravel/bootstrap/cache/.gitignore": "240a3e0d37d2e86b614063f5347eb02d4f99ca6c254de6b82871ff8d95532a7d",
+    "apps/laravel/composer.json": "3db63293b4eadb1c926fd9f0d0d64dc2cbec25b96b20ddd6a34065054e167f3f",
+    "apps/laravel/composer.lock": "5dc5ad2873b4f6858b12331f1221b1d89add2a4ba3352fdc1ba423fc01d4ae92",
+    "apps/laravel/config/app.php": "3974d29208bb8ded5b0e381715de7f35a3f7b38c769657b23189d5cfe77a1094",
+    "apps/laravel/config/cache.php": "b209a9d1aebb4b37a272e2a299511169d9ee1d0fdfd8f35cce40ce0129d5cdfe",
+    "apps/laravel/config/logging.php": "b376a779350ea824523f1b96a8156e1b6db6c9339e172e8119729a9f6561649c",
+    "apps/laravel/config/session.php": "ef09fdac7eca30546d62654693c50eaf6b096e98e157851546ce39a85ff52ada",
+    "apps/laravel/config/view.php": "4d24db82555f9fa6c945aab63dc6c6078326020cb6493a76aec21eb552bc4a0b",
+    "apps/laravel/public/index.php": "ca91533ce27d045fce7ecb9fdf1a678aeebb1981a74632493d19203ba92d8d98",
+    "apps/laravel/routes/bench.php": "1fed7339748f7faa7cbeae7bd126bd3a630c3ceb20cc7c181e2f5e34af2f049d",
+    "apps/ml/composer.json": "91e2fc3deed61ab314e8aa485bba366f69dc6377393e764ff110dd94fb12bc5a",
+    "apps/ml/composer.lock": "3ba0048380f6867767b47fe8f4f5ce2e689d9b28aa2e5ba147de9bf73f72a1d3",
+    "apps/ml/overlay/app/Controller/BenchController.php": "41a4510ceeb2654993cfcea2fd86a942923d38dca2d4278dae7de8350acbf142",
+    "apps/ml/overlay/app/Service/SequentialWorker.php": "1e9872a12de836af48d147eee92d046d193a5c818f085c715f053e85ea314510",
+    "apps/ml/overlay/app/Service/WorkerDatabaseTransactions.php": "7026db41ae6afeb2eb5733a259011db2507bdec20e54d27a66bd342d2e6d91c9",
+    "apps/ml/overlay/bin/worker.php": "ea917112c413883f62500e30bca50048d6c6766f54b0f77995de3700bf005a66",
+    "apps/symfony/.gitignore": "efdab6a9fccf8cbcaddc4ae2ccaf2058c520b352e13aaba50941fb171f8e3644",
+    "apps/symfony/README.md": "d487478d4d58bc6fc619831ea95e7b9a3758db9daf1c8707f0683a231233f464",
+    "apps/symfony/bin/worker.php": "3296cc194db0faf29305c56d17990f6c71fc87bcb4828a77bdd096e1d4630dc4",
+    "apps/symfony/bootstrap.php": "8df4266f585ff96b369d48cc048ba3ff0109626c4d9ad25075f94e04a3d5b34d",
+    "apps/symfony/composer.json": "69992e81d3190681da8eed6c21f03a03a05837ab1cc846bca204164d9d8a092c",
+    "apps/symfony/composer.lock": "616a80de5759362ab375d409f23c505c69ebacf0a3102c704ca6f43ac78cd5c4",
+    "apps/symfony/public/index.php": "972afbf35ba80c6437e98bcd88c8175d6ed17a10a830b67d923ded2fa91cc99e",
+    "apps/symfony/src/Controller/BenchController.php": "a8e5343ca8ba55e80f7a0d1f760d8bdff225c1eb6eb3f02bb92d3ac23b3dfe57",
+    "apps/symfony/src/Kernel.php": "532bd5bed4ec5069d08715bbb36f33360b7bec0406c6cd08d415910fe31ebd79",
+    "bench/load.js": "95aab137457ae3df359919900b35a65613e8460710abcef65398d1770be247ec",
+    "bench/page.php": "1fcbcba6a9a8e2d7c8fa4c4fe9cc2f0b7a3d1da33aa0e0e83e1b4fcdb0adb001",
+    "bench/proc.sh": "c6b0c2f8c743e3b5ae5ae33bdb824e3b6764826e471f2c76e7014122d0fb6b3a",
+    "bench/run.py": "7a68422bdcb02237e16bdb23a8895c436845079dcf4dce49115ae97d015d47d9",
+    "bench/seed.php": "1b4ef93d8fc2bbcc53e0f3d09b3059311ceca6305069125146da5c3e78678cb0",
+    "bench/shared.php": "eb1a9f23296d7ae9787f46674d3dc53ae73fd903dc8f90672807b8942ff71c4a",
+    "compose.yaml": "183a8b2bea130c1c724c565845807ed8a157f88f6e4a405dd6997308e13343a6",
+    "docker/Dockerfile": "076779398e71c7af28326c9bcb2318eb02fcd02e1bd65df0da2d890f23788342",
+    "docker/bench.ini": "8da5ba8f303cf92faa812e12a49095a41a461835fee8f247d09db6f06c1c6c12",
+    "docker/fpm.Caddyfile": "e3b59e748e50b39f37aab56cae5eda5b29937d9727ba4dcb860e22f697030f34",
+    "docker/fpm.conf": "ad27b24b7a8309fbc2472eeb9cf1e3b339ec5226b8a78e2d1baac6f31562c066",
+    "docker/worker.Caddyfile": "875b5b3ff1fb769d23474aec1d5b7115a3dc9d75e0e1a81eed096e5b1e0901b7"
+  }
+}

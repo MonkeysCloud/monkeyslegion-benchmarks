@@ -1,0 +1,14 @@
+name: Benchmark fixture smoke
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Build and validate all runtime paths
+        run: |
+          python3 bench/run.py .runs/ci --trials 1 --rates 20 --warmup 2 --seconds 3
+          python3 bench/summarize.py .runs/ci >> "$GITHUB_STEP_SUMMARY"

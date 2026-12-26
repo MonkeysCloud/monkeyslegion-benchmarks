@@ -1,0 +1,202 @@
+ Image bench-symfony-worker Building 
+ Image bench-symfony-php Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.32kB done
+#1 DONE 0.0s
+
+#2 [php internal] load build definition from Dockerfile
+#2 transferring dockerfile: 2.63kB done
+#2 DONE 0.0s
+
+#3 [php] resolve image config for docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#3 DONE 0.0s
+
+#4 [php] docker-image://docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
+#4 resolve docker.io/docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183 done
+#4 CACHED
+
+#5 [worker internal] load metadata for docker.io/dunglas/frankenphp:1.12.1-php8.4-bookworm@sha256:668afd9d0b5faeab7cacdfb4950bf5302190d917e0b5993bcd66011cf5560a38
+#5 DONE 0.0s
+
+#6 [php internal] load metadata for docker.io/library/php:8.4.19-fpm-bookworm@sha256:7b0f2acae67bd1678a12abcb359023c4e4fd168a87f4704f5a75c96f0a5406d5
+#6 DONE 0.0s
+
+#7 [php internal] load metadata for docker.io/library/composer:2.10.2@sha256:d020706319701a44468968321dccd0fce6620190159a7a9ec195d78e6e971c71
+#7 DONE 0.0s
+
+#8 [worker internal] load .dockerignore
+#8 transferring context: 84B done
+#8 DONE 0.0s
+
+#9 [php internal] load build context
+#9 transferring context: 85.35kB done
+#9 DONE 0.0s
+
+#10 [worker internal] load build context
+#10 transferring context: 85.35kB done
+#10 DONE 0.0s
+
+#11 [php composer 1/1] FROM docker.io/library/composer:2.10.2@sha256:d020706319701a44468968321dccd0fce6620190159a7a9ec195d78e6e971c71
+#11 resolve docker.io/library/composer:2.10.2@sha256:d020706319701a44468968321dccd0fce6620190159a7a9ec195d78e6e971c71 done
+#11 DONE 0.0s
+
+#12 [php source-base 1/2] FROM docker.io/library/php:8.4.19-fpm-bookworm@sha256:7b0f2acae67bd1678a12abcb359023c4e4fd168a87f4704f5a75c96f0a5406d5
+#12 resolve docker.io/library/php:8.4.19-fpm-bookworm@sha256:7b0f2acae67bd1678a12abcb359023c4e4fd168a87f4704f5a75c96f0a5406d5 done
+#12 DONE 0.0s
+
+#13 [worker worker 1/2] FROM docker.io/dunglas/frankenphp:1.12.1-php8.4-bookworm@sha256:668afd9d0b5faeab7cacdfb4950bf5302190d917e0b5993bcd66011cf5560a38
+#13 resolve docker.io/dunglas/frankenphp:1.12.1-php8.4-bookworm@sha256:668afd9d0b5faeab7cacdfb4950bf5302190d917e0b5993bcd66011cf5560a38 done
+#13 DONE 0.0s
+
+#14 [php source-base 2/2] WORKDIR /app
+#14 CACHED
+
+#15 [php symfony 1/1] COPY apps/symfony/ /app/
+#15 DONE 0.0s
+
+#16 [php symfony 1/1] COPY apps/symfony/ /app/
+#16 CACHED
+
+#17 [php installed 2/3] COPY --from=app-source /app/ /app/
+#17 CANCELED
+
+#18 [worker installed 1/3] WORKDIR /app
+#18 CACHED
+
+#19 [worker installed 2/3] COPY --from=app-source /app/ /app/
+#19 DONE 0.0s
+
+#18 [php installed 1/3] WORKDIR /app
+#18 CACHED
+
+#20 [worker installed 3/3] RUN --mount=type=cache,target=/tmp/bench-composer/cache     if [ "symfony" = symfony ]; then         composer install --no-interaction --no-dev --prefer-dist --no-scripts --optimize-autoloader;     else         composer install --no-interaction --no-dev --prefer-dist --no-plugins --no-scripts --optimize-autoloader;     fi && mkdir -p var/cache var/logs storage/framework/views
+#20 0.205 Installing dependencies from lock file
+#20 0.206 Verifying lock file contents can be installed on current platform.
+#20 0.440 Package operations: 26 installs, 0 updates, 0 removals
+#20 0.442   - Downloading symfony/runtime (v8.2.1)
+#20 0.446   - Downloading symfony/polyfill-deepclone (v1.44.1)
+#20 0.446   - Downloading symfony/var-exporter (v8.2.2)
+#20 0.447   - Downloading symfony/routing (v8.2.2)
+#20 0.448   - Downloading symfony/http-foundation (v8.2.2)
+#20 0.448   - Downloading symfony/event-dispatcher (v8.2.1)
+#20 0.448   - Downloading symfony/var-dumper (v8.2.1)
+#20 0.449   - Downloading symfony/error-handler (v8.2.2)
+#20 0.449   - Downloading symfony/http-kernel (v8.2.2)
+#20 0.449   - Downloading symfony/finder (v8.2.2)
+#20 0.449   - Downloading symfony/filesystem (v8.2.2)
+#20 0.450   - Downloading symfony/dependency-injection (v8.2.2)
+#20 0.450   - Downloading symfony/config (v8.2.2)
+#20 0.450   - Downloading symfony/cache (v8.2.2)
+#20 0.450   - Downloading symfony/framework-bundle (v8.2.2)
+#20 0.455   0/15 [>---------------------------]   0%
+#20 0.960   3/15 [=====>----------------------]  20%
+#20 1.071   8/15 [==============>-------------]  53%
+#20 1.179  11/15 [====================>-------]  73%
+#20 1.277  14/15 [==========================>-]  93%
+#20 1.279  15/15 [============================] 100%
+#20 1.280   - Installing symfony/runtime (v8.2.1): Extracting archive
+#20 1.291   - Installing psr/cache (3.0.0): Extracting archive
+#20 1.291   - Installing symfony/cache-contracts (v3.8.1): Extracting archive
+#20 1.292   - Installing psr/event-dispatcher (1.0.0): Extracting archive
+#20 1.292   - Installing symfony/event-dispatcher-contracts (v3.8.1): Extracting archive
+#20 1.293   - Installing symfony/polyfill-deepclone (v1.44.1): Extracting archive
+#20 1.294   - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+#20 1.294   - Installing symfony/var-exporter (v8.2.2): Extracting archive
+#20 1.294   - Installing psr/container (2.0.2): Extracting archive
+#20 1.295   - Installing symfony/service-contracts (v3.8.1): Extracting archive
+#20 1.295   - Installing symfony/routing (v8.2.2): Extracting archive
+#20 1.296   - Installing symfony/polyfill-php85 (v1.44.0): Extracting archive
+#20 1.296   - Installing symfony/polyfill-mbstring (v1.44.1): Extracting archive
+#20 1.296   - Installing symfony/polyfill-ctype (v1.37.0): Extracting archive
+#20 1.296   - Installing symfony/http-foundation (v8.2.2): Extracting archive
+#20 1.296   - Installing symfony/event-dispatcher (v8.2.1): Extracting archive
+#20 1.296   - Installing symfony/var-dumper (v8.2.1): Extracting archive
+#20 1.296   - Installing psr/log (3.0.2): Extracting archive
+#20 1.296   - Installing symfony/error-handler (v8.2.2): Extracting archive
+#20 1.296   - Installing symfony/http-kernel (v8.2.2): Extracting archive
+#20 1.296   - Installing symfony/finder (v8.2.2): Extracting archive
+#20 1.297   - Installing symfony/filesystem (v8.2.2): Extracting archive
+#20 1.297   - Installing symfony/dependency-injection (v8.2.2): Extracting archive
+#20 1.297   - Installing symfony/config (v8.2.2): Extracting archive
+#20 1.297   - Installing symfony/cache (v8.2.2): Extracting archive
+#20 1.297   - Installing symfony/framework-bundle (v8.2.2): Extracting archive
+#20 1.301   0/25 [>---------------------------]   0%
+#20 1.337  25/25 [============================] 100%
+#20 1.668 Generating optimized autoload files
+#20 1.787 22 packages you are using are looking for funding.
+#20 1.787 Use the `composer fund` command to find out more!
+#20 DONE 1.8s
+
+#21 [worker worker 2/2] COPY docker/worker.Caddyfile /bench-config/Caddyfile
+#21 CACHED
+
+#22 [worker fixture 1/2] COPY bench/shared.php bench/page.php bench/seed.php /bench/
+#22 CACHED
+
+#23 [worker fixture 2/2] RUN php /bench/seed.php && chmod 0444 /bench/fixture.sqlite && rm /bench/seed.php
+#23 CACHED
+
+#24 [worker bench 1/4] WORKDIR /app
+#24 CACHED
+
+#25 [php fpm 2/2] COPY docker/fpm.conf /usr/local/etc/php-fpm.d/zzz-bench.conf
+#25 CACHED
+
+#26 [php bench 1/4] WORKDIR /app
+#26 CACHED
+
+#27 [php installed 3/3] RUN --mount=type=cache,target=/tmp/bench-composer/cache     if [ "symfony" = symfony ]; then         composer install --no-interaction --no-dev --prefer-dist --no-scripts --optimize-autoloader;     else         composer install --no-interaction --no-dev --prefer-dist --no-plugins --no-scripts --optimize-autoloader;     fi && mkdir -p var/cache var/logs storage/framework/views
+#27 CACHED
+
+#28 [worker bench 2/4] COPY --chown=www-data:www-data --from=installed /app/ /app/
+#28 DONE 0.1s
+
+#29 [php bench 2/4] COPY --chown=www-data:www-data --from=installed /app/ /app/
+#29 DONE 0.1s
+
+#30 [php fixture 1/2] COPY bench/shared.php bench/page.php bench/seed.php /bench/
+#30 CACHED
+
+#31 [php fixture 2/2] RUN php /bench/seed.php && chmod 0444 /bench/fixture.sqlite && rm /bench/seed.php
+#31 CACHED
+
+#32 [php bench 3/4] COPY --from=fixture /bench/ /bench/
+#32 DONE 0.0s
+
+#33 [worker bench 3/4] COPY --from=fixture /bench/ /bench/
+#33 DONE 0.0s
+
+#34 [php bench 4/4] COPY docker/bench.ini /usr/local/etc/php/conf.d/zz-bench.ini
+#34 DONE 0.0s
+
+#35 [worker bench 4/4] COPY docker/bench.ini /usr/local/etc/php/conf.d/zz-bench.ini
+#35 DONE 0.0s
+
+#36 [php] exporting to image
+#36 exporting layers 0.1s done
+#36 exporting manifest sha256:c0c27719e380c341df69171daa75b0874232f072c576adadfeb468066a80a321
+#36 exporting manifest sha256:c0c27719e380c341df69171daa75b0874232f072c576adadfeb468066a80a321 done
+#36 exporting config sha256:129170ac6568ee1edc3b634eb3f18249ef32a147ebb3c22db3d8029b42596b96 done
+#36 exporting attestation manifest sha256:0bbd0d167ef9a0a3f0163ac9d23875356eb2fde5ece39b05407145e99139139c done
+#36 exporting manifest list sha256:7a5ca139faeaa1b28ed17b1d49e573e851b9fa7377849dc7336a745e3d96ad84 done
+#36 naming to docker.io/library/bench-symfony-php:latest done
+#36 unpacking to docker.io/library/bench-symfony-php:latest 0.1s done
+#36 DONE 0.2s
+
+#37 [worker] exporting to image
+#37 exporting layers 0.1s done
+#37 exporting manifest sha256:19a1ceda4e610efdc85a516748b9c82a8e7da848c850b26c7f71769cfc4c51a3 done
+#37 exporting config sha256:35cdac2d4818f0485b7f1e9b9746838737404bf48820d9ac4562b9622e67866b done
+#37 exporting attestation manifest sha256:dc213a40f777400ce97a57daac63a160c88883e71a2b830afbe8d4d060ff1dfb done
+#37 exporting manifest list sha256:86375452f845f58c16ee0c10ee2f267ee6363b333c71a6b14cd238f6d33d0aaf done
+#37 naming to docker.io/library/bench-symfony-worker:latest done
+#37 unpacking to docker.io/library/bench-symfony-worker:latest 0.1s done
+#37 DONE 0.3s
+
+#38 [php] resolving provenance for metadata file
+#38 DONE 0.0s
+
+#39 [worker] resolving provenance for metadata file
+#39 DONE 0.0s
+ Image bench-symfony-php Built 
+ Image bench-symfony-worker Built 

@@ -6,7 +6,8 @@
     "require": {
         "php": "^8.4",
         "ext-pdo_sqlite": "*",
-        "symfony/framework-bundle": "~7.4.0"
+        "symfony/framework-bundle": "8.2.2",
+        "symfony/runtime": "8.2.1"
     },
     "autoload": {
         "psr-4": {
@@ -14,8 +15,11 @@
         }
     },
     "config": {
+        "allow-plugins": {
+            "symfony/runtime": true
+        },
         "platform": {
-            "php": "8.4.0"
+            "php": "8.4.19"
         },
         "sort-packages": true
     }

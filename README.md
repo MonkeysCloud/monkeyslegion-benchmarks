@@ -1,6 +1,6 @@
 # MonkeysLegion HTTP benchmarks
 
-Reproduce a fixed-arrival-rate comparison of PHP-FPM and FrankenPHP worker mode on one Docker host. The fixtures use MonkeysLegion 2.3.0 + Runtime 0.1.0, Laravel 13.49.0 + Octane 2.28.0, and Symfony 7.4.27 LTS with a reused FrameworkBundle kernel. This is not the planned Symfony 8.2 + Runtime comparison.
+Reproduce a fixed-arrival-rate comparison of PHP-FPM and FrankenPHP worker mode on one Docker host. The fixtures use MonkeysLegion 2.3.0 + Runtime 0.1.0, Laravel 13.49.0 + Octane 2.28.0, and Symfony 8.2.2 with Symfony Runtime 8.2.1's built-in FrankenPHP runner.
 
 ## Run
 

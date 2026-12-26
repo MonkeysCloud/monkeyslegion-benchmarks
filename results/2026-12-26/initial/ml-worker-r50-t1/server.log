@@ -1,0 +1,17 @@
+worker-1  | 2026-12-26T01:52:22.991274842Z {"level":"info","ts":1798249942.991192,"msg":"maxprocs: Honoring GOMAXPROCS=\"1\" as set in environment"}
+worker-1  | 2026-12-26T01:52:22.991297092Z {"level":"info","ts":1798249942.9912035,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":483183820,"previous":9223372036854775807}
+worker-1  | 2026-12-26T01:52:22.991298676Z {"level":"info","ts":1798249942.9912055,"msg":"using config from file","file":"/bench-config/Caddyfile"}
+worker-1  | 2026-12-26T01:52:22.991299509Z {"level":"info","ts":1798249942.991206,"msg":"adapted config to JSON","adapter":"caddyfile"}
+worker-1  | 2026-12-26T01:52:22.991300342Z {"level":"warn","ts":1798249942.9912066,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/bench-config/Caddyfile","line":2}
+worker-1  | 2026-12-26T01:52:22.991301342Z {"level":"warn","ts":1798249942.991208,"logger":"admin","msg":"admin endpoint disabled"}
+worker-1  | 2026-12-26T01:52:22.991495759Z {"level":"info","ts":1798249942.991455,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x568197b66200"}
+worker-1  | 2026-12-26T01:52:23.033962592Z {"level":"info","ts":1798249943.0338502,"logger":"http.handlers.php","msg":"[bench/ml] sequential worker booted (up to 250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:52:23.038330801Z {"level":"info","ts":1798249943.038258,"logger":"http.handlers.php","msg":"[bench/ml] sequential worker booted (up to 250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:52:23.038373259Z {"level":"info","ts":1798249943.0383315,"logger":"frankenphp","msg":"FrankenPHP started 🐘","php_version":"8.4.19","num_threads":4,"max_threads":4}
+worker-1  | 2026-12-26T01:52:23.039832092Z {"level":"info","ts":1798249943.0397725,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1"]}
+worker-1  | 2026-12-26T01:52:23.040314592Z {"level":"info","ts":1798249943.0402687,"msg":"autosaved config (load with --resume flag)","file":"/tmp/bench-config/caddy/autosave.json"}
+worker-1  | 2026-12-26T01:52:23.040319676Z {"level":"info","ts":1798249943.040276,"msg":"serving initial configuration"}
+worker-1  | 2026-12-26T01:52:23.040761967Z {"level":"info","ts":1798249943.040725,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/tmp/bench-data/caddy"}
+worker-1  | 2026-12-26T01:52:23.040998884Z {"level":"info","ts":1798249943.0409734,"logger":"tls","msg":"finished cleaning storage units"}
+worker-1  | 2026-12-26T01:52:29.230345429Z {"level":"info","ts":1798249949.2301993,"logger":"http.handlers.php","msg":"[bench/ml] sequential worker booted (up to 250 requests per boot)","syslog_level":"notice"}
+worker-1  | 2026-12-26T01:52:34.231232167Z {"level":"info","ts":1798249954.2309682,"logger":"http.handlers.php","msg":"[bench/ml] sequential worker booted (up to 250 requests per boot)","syslog_level":"notice"}

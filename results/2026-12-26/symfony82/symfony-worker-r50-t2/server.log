@@ -1,0 +1,13 @@
+worker-1  | 2026-12-26T01:59:15.059772172Z {"level":"info","ts":1798250355.0596993,"msg":"maxprocs: Honoring GOMAXPROCS=\"1\" as set in environment"}
+worker-1  | 2026-12-26T01:59:15.059791047Z {"level":"info","ts":1798250355.059711,"msg":"GOMEMLIMIT is updated","GOMEMLIMIT":483183820,"previous":9223372036854775807}
+worker-1  | 2026-12-26T01:59:15.059792589Z {"level":"info","ts":1798250355.059713,"msg":"using config from file","file":"/bench-config/Caddyfile"}
+worker-1  | 2026-12-26T01:59:15.059793505Z {"level":"info","ts":1798250355.0597138,"msg":"adapted config to JSON","adapter":"caddyfile"}
+worker-1  | 2026-12-26T01:59:15.059794422Z {"level":"warn","ts":1798250355.0597146,"msg":"Caddyfile input is not formatted; run 'caddy fmt --overwrite' to fix inconsistencies","adapter":"caddyfile","file":"/bench-config/Caddyfile","line":2}
+worker-1  | 2026-12-26T01:59:15.059795964Z {"level":"warn","ts":1798250355.0597167,"logger":"admin","msg":"admin endpoint disabled"}
+worker-1  | 2026-12-26T01:59:15.059943380Z {"level":"info","ts":1798250355.0599,"logger":"tls.cache.maintenance","msg":"started background certificate maintenance","cache":"0x6978d1f48000"}
+worker-1  | 2026-12-26T01:59:15.071437297Z {"level":"info","ts":1798250355.071382,"logger":"frankenphp","msg":"FrankenPHP started 🐘","php_version":"8.4.19","num_threads":4,"max_threads":4}
+worker-1  | 2026-12-26T01:59:15.072646422Z {"level":"info","ts":1798250355.072608,"logger":"http.log","msg":"server running","name":"srv0","protocols":["h1"]}
+worker-1  | 2026-12-26T01:59:15.073114589Z {"level":"info","ts":1798250355.073084,"msg":"autosaved config (load with --resume flag)","file":"/tmp/bench-config/caddy/autosave.json"}
+worker-1  | 2026-12-26T01:59:15.073117505Z {"level":"info","ts":1798250355.073092,"msg":"serving initial configuration"}
+worker-1  | 2026-12-26T01:59:15.073649797Z {"level":"info","ts":1798250355.0736175,"logger":"tls","msg":"cleaning storage unit","storage":"FileStorage:/tmp/bench-data/caddy"}
+worker-1  | 2026-12-26T01:59:15.074020714Z {"level":"info","ts":1798250355.0739958,"logger":"tls","msg":"finished cleaning storage units"}

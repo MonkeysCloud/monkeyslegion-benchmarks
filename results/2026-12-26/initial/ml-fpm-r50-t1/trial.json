@@ -1,0 +1,17 @@
+{
+  "app": "ml",
+  "engine": "fpm",
+  "repetition": 1,
+  "rate": 50,
+  "marker": "",
+  "started": "2026-12-26T01:52:09.626365+00:00",
+  "images": {
+    "php": "sha256:88a925b1c832732442a15a44d054cde1e30070d541e83d947f7111522fc6e8b1",
+    "proxy": "sha256:834468128c7696cec0ceea6172f7d692daf645ae51983ca76e39da54a97c570d"
+  },
+  "warmupExit": 0,
+  "measurementStarted": "2026-12-26T01:52:13.889518+00:00",
+  "measurementExit": 0,
+  "measurementEnded": "2026-12-26T01:52:22.137888+00:00",
+  "ended": "2026-12-26T01:52:22.753024+00:00"
+}

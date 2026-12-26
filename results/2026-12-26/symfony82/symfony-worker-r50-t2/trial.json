@@ -1,0 +1,16 @@
+{
+  "app": "symfony",
+  "engine": "worker",
+  "repetition": 2,
+  "rate": 50,
+  "marker": "9abc224cba62ae50240638b7a9d76dc6",
+  "started": "2026-12-26T01:59:14.873737+00:00",
+  "images": {
+    "worker": "sha256:86375452f845f58c16ee0c10ee2f267ee6363b333c71a6b14cd238f6d33d0aaf"
+  },
+  "warmupExit": 0,
+  "measurementStarted": "2026-12-26T01:59:18.910245+00:00",
+  "measurementExit": 0,
+  "measurementEnded": "2026-12-26T01:59:27.106361+00:00",
+  "ended": "2026-12-26T01:59:27.681979+00:00"
+}

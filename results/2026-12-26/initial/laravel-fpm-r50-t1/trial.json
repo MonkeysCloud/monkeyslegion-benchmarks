@@ -1,0 +1,17 @@
+{
+  "app": "laravel",
+  "engine": "fpm",
+  "repetition": 1,
+  "rate": 50,
+  "marker": "",
+  "started": "2026-12-26T01:52:36.024353+00:00",
+  "images": {
+    "php": "sha256:00a41bc69188e52b197b0179ded3aaf2451393497f77d13693e0d8be21af0273",
+    "proxy": "sha256:834468128c7696cec0ceea6172f7d692daf645ae51983ca76e39da54a97c570d"
+  },
+  "warmupExit": 0,
+  "measurementStarted": "2026-12-26T01:52:40.300606+00:00",
+  "measurementExit": 0,
+  "measurementEnded": "2026-12-26T01:52:48.535125+00:00",
+  "ended": "2026-12-26T01:52:49.163124+00:00"
+}

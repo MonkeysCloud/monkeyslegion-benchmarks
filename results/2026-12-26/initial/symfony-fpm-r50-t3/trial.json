@@ -1,0 +1,17 @@
+{
+  "app": "symfony",
+  "engine": "fpm",
+  "repetition": 3,
+  "rate": 50,
+  "marker": "",
+  "started": "2026-12-26T01:55:39.517815+00:00",
+  "images": {
+    "php": "sha256:a1b335fd79d7c415ff2358618707610762df6bd5ce2503b2ea5e360c9de16896",
+    "proxy": "sha256:834468128c7696cec0ceea6172f7d692daf645ae51983ca76e39da54a97c570d"
+  },
+  "warmupExit": 0,
+  "measurementStarted": "2026-12-26T01:55:43.799279+00:00",
+  "measurementExit": 0,
+  "measurementEnded": "2026-12-26T01:55:52.087628+00:00",
+  "ended": "2026-12-26T01:55:52.765673+00:00"
+}
